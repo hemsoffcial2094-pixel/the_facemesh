@@ -1,0 +1,44 @@
+{
+  "camera": {
+    "device_index": 0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  },
+  "face_mesh": {
+    "max_faces": 1,
+    "min_detection_confidence": 0.7,
+    "min_tracking_confidence": 0.7,
+    "refine_landmarks": true
+  },
+  "features": {
+    "show_landmarks": true,
+    "show_mesh": true,
+    "show_fps": true,
+    "show_measurements": true,
+    "blink_detection": true,
+    "eye_tracking": true,
+    "head_pose": true,
+    "expression_detection": true
+  },
+  "blink": {
+    "ear_threshold": 0.22,
+    "consecutive_frames": 2
+  },
+  "paths": {
+    "screenshots": "assets/screenshots",
+    "recordings": "assets/recordings",
+    "logs": "assets/logs"
+  },
+  "recording": {
+    "codec": "mp4v",
+    "extension": ".mp4"
+  },
+  "display": {
+    "dashboard_opacity": 0.6,
+    "font_scale": 0.55,
+    "landmark_color": [0, 255, 0],
+    "mesh_color": [0, 128, 255],
+    "text_color": [255, 255, 255]
+  }
+}
